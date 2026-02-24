@@ -1,0 +1,116 @@
+{
+    "0000": [
+        {
+            "PreviouslyGenerated": "import pandas as pd\nimport numpy as np\nimport arcticfox ",
+            "Existing": "import pandas as pd\nimport numpy as np\nimport arcticfox "
+        }
+    ],
+    "243905744275264451": [
+        {
+            "PreviouslyGenerated": "arcticfox.projectpath('analyze_fish.py') ",
+            "Existing": "arcticfox.projectpath('analyze_fish.py') "
+        }
+    ],
+    "013905744275264451": [
+        {
+            "PreviouslyGenerated": "fish_swimDf = pd.read_csv('X:/Code/GitHub/ArcticFoxMain/DailyChallenges/ArcticFoxDailyChallenge_2_24_2026/fish_swim.csv')\nfish_swimDf['date'] = pd.to_datetime(fish_swimDf['date']) ",
+            "Existing": "fish_swimDf = pd.read_csv('X:/Code/GitHub/ArcticFoxMain/DailyChallenges/ArcticFoxDailyChallenge_2_24_2026/fish_swim.csv')\nfish_swimDf['date'] = pd.to_datetime(fish_swimDf['date']) "
+        },
+        {
+            "PreviouslyGenerated": "fish_swimDf = pd.read_csv('fish_swim.csv')\nfish_swimDf['date'] = pd.to_datetime(fish_swimDf['date']) ",
+            "Existing": "fish_swimDf = pd.read_csv('fish_swim.csv')\nfish_swimDf['date'] = pd.to_datetime(fish_swimDf['date']) "
+        }
+    ],
+    "243905176206714451": [
+        {
+            "PreviouslyGenerated": "pd.set_option('display.width', 10000)\npd.set_option('display.max_columns', None) ",
+            "Existing": "pd.set_option('display.width', 10000)\npd.set_option('display.max_columns', None) "
+        }
+    ],
+    "013905176206714451": [
+        {
+            "PreviouslyGenerated": "print(fish_swimDf.astype(str).fillna('').head()) #)1 ",
+            "Existing": "print(fish_swimDf.astype(str).fillna('').head()) #)1 "
+        },
+        {
+            "PreviouslyGenerated": "print(fish_swimDf.astype(str).fillna('').head(n=30)) #)1 ",
+            "Existing": "print(fish_swimDf.astype(str).fillna('').head(n=30)) #)1 "
+        },
+        {
+            "PreviouslyGenerated": "print(fish_swimDf.astype(str).fillna('').head(n=30)) #)2 ",
+            "Existing": "print(fish_swimDf.astype(str).fillna('').head(n=30)) #)2 "
+        }
+    ],
+    "013905980907764451": [
+        {
+            "PreviouslyGenerated": "# No column found in some part of the condition\n# Please italicize columns names\n# Highlight the column name and press alt + i\n# Or select columns from the options below\n\n#***- Use speed as column? #> ` select <i> speed\n#***- Use distance_m as column? #> ` select <i> distance_m\n#***- Use swim_time_seconds as column? #> ` select <i> swim_time_seconds\n\n'speed' = 'distance_m' / 'swim_time_seconds' ",
+            "Existing": "# No column found in some part of the condition\n# Please italicize columns names\n# Highlight the column name and press alt + i\n# Or select columns from the options below\n\n#***- Use speed as column? #> ` select <i> speed\n#***- Use distance_m as column? #> ` select <i> distance_m\n#***- Use swim_time_seconds as column? #> ` select <i> swim_time_seconds\n\n'speed' = 'distance_m' / 'swim_time_seconds' "
+        },
+        {
+            "PreviouslyGenerated": "fish_swimDf['speed'] = fish_swimDf['distance_m'] / fish_swimDf['swim_time_seconds'] ",
+            "Existing": "fish_swimDf['speed'] = fish_swimDf['distance_m'] / fish_swimDf['swim_time_seconds'] "
+        }
+    ],
+    "013905266694054451": [
+        {
+            "PreviouslyGenerated": "fish_swimDf.sort_values(by='date', inplace=True) ",
+            "Existing": "fish_swimDf.sort_values(by='date', inplace=True) "
+        }
+    ],
+    "013905664897004451": [
+        {
+            "PreviouslyGenerated": "fish_swimDf = fish_swimDf.reset_index(drop=True) ",
+            "Existing": "fish_swimDf = fish_swimDf.reset_index(drop=True) "
+        }
+    ],
+    "013905334547994451": [
+        {
+            "PreviouslyGenerated": "#***ColumnAverage: Gets the average value of one or more columns. Furthermore, can get the average while being grouped by another column or category, perform a rolling average or sliding window average, can get an average for only rows that meet a condition, and can add the result to the dataframe as a new column\n#***\n#***Which of the following would you like to do?\n#***-Average of every numeric column? #> `select\n#***\n#***-Average of each specified column(s) #> `select ? --columns ? --af a1\n#***-Average of each specified column(s), grouped by other column(s) #> `select ? --columns ? --group ?\n#***\n#***-Average of each specified column(s) for rows that meet a criteria #> `select ? --columns ? --where ?\n#***-Average of each specified column(s) for rows that meet a criteria, grouped by other column(s) #> `select ? --columns ? --group ? --where ?\n#***\n#***- Moving windowAverage of each specified column(s) #> `select ? --columns ? --rolling ?\n#***- Moving windowAverage of each specified column(s), grouped by other column(s) #> `select ? --columns ? --rolling ? --group ?",
+            "Existing": "#***ColumnAverage: Gets the average value of one or more columns. Furthermore, can get the average while being grouped by another column or category, perform a rolling average or sliding window average, can get an average for only rows that meet a condition, and can add the result to the dataframe as a new column\n#***\n#***Which of the following would you like to do?\n#***-Average of every numeric column? #> `select\n#***\n#***-Average of each specified column(s) #> `select ? --columns ? --af a1\n#***-Average of each specified column(s), grouped by other column(s) #> `select ? --columns ? --group ?\n#***\n#***-Average of each specified column(s) for rows that meet a criteria #> `select ? --columns ? --where ?\n#***-Average of each specified column(s) for rows that meet a criteria, grouped by other column(s) #> `select ? --columns ? --group ? --where ?\n#***\n#***- Moving windowAverage of each specified column(s) #> `select ? --columns ? --rolling ?\n#***- Moving windowAverage of each specified column(s), grouped by other column(s) #> `select ? --columns ? --rolling ? --group ?"
+        },
+        {
+            "PreviouslyGenerated": "#***Would you also like to add the result into the datafram in a new column?\n#***- Yes, add result to dataframe? #> `select --addToDataframe\n#***- No, I'm done? #> `select\n#***\n#****** --columns ? ***\n#***Change --columns ? to a list of one or more columns.\n#***- Single Column Example: --columns Speed\n#***- Multiple Column Example: --columns Speed Acceleration Distance\n#***\n#****** --rolling ? ***\n#***Change --rolling ? to the number of records of which to perform the sliding window analysis.\n#***- Example: --rolling 5\n#***\n#****** --group ? ***\n#***Change --groups ? to a list of one or more columns on which to group the result by.\n#***- Single Column Example: --group City\n#***- Multiple Column Example: --group CarModel Color ",
+            "Existing": "#***Would you also like to add the result into the datafram in a new column?\n#***- Yes, add result to dataframe? #> `select --addToDataframe\n#***- No, I'm done? #> `select\n#***\n#****** --columns ? ***\n#***Change --columns ? to a list of one or more columns.\n#***- Single Column Example: --columns Speed\n#***- Multiple Column Example: --columns Speed Acceleration Distance\n#***\n#****** --rolling ? ***\n#***Change --rolling ? to the number of records of which to perform the sliding window analysis.\n#***- Example: --rolling 5\n#***\n#****** --group ? ***\n#***Change --groups ? to a list of one or more columns on which to group the result by.\n#***- Single Column Example: --group City\n#***- Multiple Column Example: --group CarModel Color "
+        },
+        {
+            "PreviouslyGenerated": "#****** --columns ? ***\n#***Change --columns ? to a list of one or more columns.\n#***- Single Column Example: --columns Speed\n#***- Multiple Column Example: --columns Speed Acceleration Distance\n#***\n#****** --rolling ? ***\n#***Change --rolling ? to the number of records of which to perform the sliding window analysis.\n#***- Example: --rolling 5\n#***\n#****** --group ? ***\n#***Change --groups ? to a list of one or more columns on which to group the result by.\n#***- Single Column Example: --group City\n#***- Multiple Column Example: --group CarModel Color ",
+            "Existing": "#****** --columns ? ***\n#***Change --columns ? to a list of one or more columns.\n#***- Single Column Example: --columns Speed\n#***- Multiple Column Example: --columns Speed Acceleration Distance\n#***\n#****** --rolling ? ***\n#***Change --rolling ? to the number of records of which to perform the sliding window analysis.\n#***- Example: --rolling 5\n#***\n#****** --group ? ***\n#***Change --groups ? to a list of one or more columns on which to group the result by.\n#***- Single Column Example: --group City\n#***- Multiple Column Example: --group CarModel Color "
+        },
+        {
+            "PreviouslyGenerated": "fish_swimDfMeanRolling3 = fish_swimDf.groupby('breed')['speed'].rolling(window=3, min_periods=1).mean()\nfish_swimDfMeanRolling3.name = 'speedMeanRolling3'\nfish_swimDfMeanRolling3Df = pd.DataFrame(fish_swimDfMeanRolling3)\nfish_swimDfMeanRolling3Df = fish_swimDfMeanRolling3Df.reset_index()\nfish_swimDfMeanRolling3Df = fish_swimDfMeanRolling3Df.rename(columns={fish_swimDfMeanRolling3Df.columns[1]: 'rowIndex'})\nfish_swimDfMeanRolling3Df = fish_swimDfMeanRolling3Df.sort_values(by='rowIndex')\nfish_swimDfMeanRolling3Df = fish_swimDfMeanRolling3Df.reset_index()\nfish_swimDf['speedMeanRolling3Grouped'] = fish_swimDfMeanRolling3Df['speedMeanRolling3'] ",
+            "Existing": "fish_swimDfMeanRolling3 = fish_swimDf.groupby('breed')['speed'].rolling(window=3, min_periods=1).mean()\nfish_swimDfMeanRolling3.name = 'speedMeanRolling3'\nfish_swimDfMeanRolling3Df = pd.DataFrame(fish_swimDfMeanRolling3)\nfish_swimDfMeanRolling3Df = fish_swimDfMeanRolling3Df.reset_index()\nfish_swimDfMeanRolling3Df = fish_swimDfMeanRolling3Df.rename(columns={fish_swimDfMeanRolling3Df.columns[1]: 'rowIndex'})\nfish_swimDfMeanRolling3Df = fish_swimDfMeanRolling3Df.sort_values(by='rowIndex')\nfish_swimDfMeanRolling3Df = fish_swimDfMeanRolling3Df.reset_index()\nfish_swimDf['speedMeanRolling3Grouped'] = fish_swimDfMeanRolling3Df['speedMeanRolling3'] "
+        }
+    ],
+    "013905102167834451": [
+        {
+            "PreviouslyGenerated": "fish_swimDfMeanRolling7 = fish_swimDf.groupby('breed')['speed'].rolling(window=7, min_periods=1).mean()\nfish_swimDfMeanRolling7.name = 'speedMeanRolling7'\nfish_swimDfMeanRolling7Df = pd.DataFrame(fish_swimDfMeanRolling7)\nfish_swimDfMeanRolling7Df = fish_swimDfMeanRolling7Df.reset_index()\nfish_swimDfMeanRolling7Df = fish_swimDfMeanRolling7Df.rename(columns={fish_swimDfMeanRolling7Df.columns[1]: 'rowIndex'})\nfish_swimDfMeanRolling7Df = fish_swimDfMeanRolling7Df.sort_values(by='rowIndex')\nfish_swimDfMeanRolling7Df = fish_swimDfMeanRolling7Df.reset_index()\nfish_swimDf['speedMeanRolling7Grouped'] = fish_swimDfMeanRolling7Df['speedMeanRolling7'] ",
+            "Existing": "fish_swimDfMeanRolling7 = fish_swimDf.groupby('breed')['speed'].rolling(window=7, min_periods=1).mean()\nfish_swimDfMeanRolling7.name = 'speedMeanRolling7'\nfish_swimDfMeanRolling7Df = pd.DataFrame(fish_swimDfMeanRolling7)\nfish_swimDfMeanRolling7Df = fish_swimDfMeanRolling7Df.reset_index()\nfish_swimDfMeanRolling7Df = fish_swimDfMeanRolling7Df.rename(columns={fish_swimDfMeanRolling7Df.columns[1]: 'rowIndex'})\nfish_swimDfMeanRolling7Df = fish_swimDfMeanRolling7Df.sort_values(by='rowIndex')\nfish_swimDfMeanRolling7Df = fish_swimDfMeanRolling7Df.reset_index()\nfish_swimDf['speedMeanRolling7Grouped'] = fish_swimDfMeanRolling7Df['speedMeanRolling7'] "
+        }
+    ],
+    "013905392226034451": [
+        {
+            "PreviouslyGenerated": "fish_swimDf['moving3GreaterThan7'] = fish_swimDf['speedMeanRolling3Grouped'] - fish_swimDf['speedMeanRolling7Grouped'] ",
+            "Existing": "fish_swimDf['moving3GreaterThan7'] = fish_swimDf['speedMeanRolling3Grouped'] - fish_swimDf['speedMeanRolling7Grouped'] "
+        }
+    ],
+    "013905316138384451": [
+        {
+            "PreviouslyGenerated": "fish_swimDfRowCount = fish_swimDf[fish_swimDf['moving3GreaterThan7'] > 0].shape[0] ",
+            "Existing": "fish_swimDfRowCount = fish_swimDf[fish_swimDf['moving3GreaterThan7'] > 0].shape[0] "
+        },
+        {
+            "PreviouslyGenerated": "fish_swimDfRowCount = fish_swimDf[fish_swimDf['moving3GreaterThan7'] > 0].shape[0]\nprint(fish_swimDfRowCount) #)1 ",
+            "Existing": "fish_swimDfRowCount = fish_swimDf[fish_swimDf['moving3GreaterThan7'] > 0].shape[0]\nprint(fish_swimDfRowCount) #)1 "
+        }
+    ],
+    "013905792155324451": [
+        {
+            "PreviouslyGenerated": "#***RowCount: Counts the number of rows in the dataframe. This kit can count the rows within a dataframe as follows:\n#***- Count the number of total rows\n#***- Count the rows grouped by a column\n#***- Count the rows where a value appears\n#***- Count the rows that match a criteria\n#***- Count the rows with missing data\n#***- Count the rows without missing data\n#***\n#***Would you like to:\n#***- Count the total number of rows? #> `select\n#***- Count the total number of rows where a value occurs? #> `select --values ?\n#***- Count the number of rows where a column has the same value? #> `select --group ?\n#***- Count the number of rows with missing values? #> `select --missing\n#***- Count the number of rows without missing values? #> `select --notMissing\n#***- Count the number of rows matching a criteria?  #> `select --where ?",
+            "Existing": "#***RowCount: Counts the number of rows in the dataframe. This kit can count the rows within a dataframe as follows:\n#***- Count the number of total rows\n#***- Count the rows grouped by a column\n#***- Count the rows where a value appears\n#***- Count the rows that match a criteria\n#***- Count the rows with missing data\n#***- Count the rows without missing data\n#***\n#***Would you like to:\n#***- Count the total number of rows? #> `select\n#***- Count the total number of rows where a value occurs? #> `select --values ?\n#***- Count the number of rows where a column has the same value? #> `select --group ?\n#***- Count the number of rows with missing values? #> `select --missing\n#***- Count the number of rows without missing values? #> `select --notMissing\n#***- Count the number of rows matching a criteria?  #> `select --where ?"
+        },
+        {
+            "PreviouslyGenerated": "#****** --where ? ***\n#***Change --where ? to a conditional statement based on the columns.\n#***** Make sure to italicize column names in --where by using either alt+i\n#***or placing _ _ around column names, such as _Age_\n#***\n#***--where filters a dataframe for the operation to only include rows that fit a criteria. Use as follows:\n#***Assume we have a dataframe of customers with columns Name, Age, ZipCode, AccountType.\n#***The following are examples of using --where.\n#***--where _Age_ > 30\n#***--where _Name_ == Amy and ZipCode == 90001\n#***\n#***--where also supports special key words: starts with, ends with, and contains\n#***--where BirthMonth starts with J and Age > 30 and Gender starts with F\n#***--where Address contains Ave\n#***--where Name ends with Jr ",
+            "Existing": "#****** --where ? ***\n#***Change --where ? to a conditional statement based on the columns.\n#***** Make sure to italicize column names in --where by using either alt+i\n#***or placing _ _ around column names, such as _Age_\n#***\n#***--where filters a dataframe for the operation to only include rows that fit a criteria. Use as follows:\n#***Assume we have a dataframe of customers with columns Name, Age, ZipCode, AccountType.\n#***The following are examples of using --where.\n#***--where _Age_ > 30\n#***--where _Name_ == Amy and ZipCode == 90001\n#***\n#***--where also supports special key words: starts with, ends with, and contains\n#***--where BirthMonth starts with J and Age > 30 and Gender starts with F\n#***--where Address contains Ave\n#***--where Name ends with Jr "
+        }
+    ]
+}

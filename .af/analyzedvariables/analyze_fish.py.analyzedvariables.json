@@ -1,0 +1,140 @@
+{
+    "variables": {
+        "fish_swimDf": {
+            "columns": [
+                {
+                    "Name": "trial_id",
+                    "ColumnType": 1
+                },
+                {
+                    "Name": "date",
+                    "ColumnType": 6
+                },
+                {
+                    "Name": "breed",
+                    "ColumnType": 0
+                },
+                {
+                    "Name": "distance_m",
+                    "ColumnType": 1
+                },
+                {
+                    "Name": "swim_time_seconds",
+                    "ColumnType": 2
+                },
+                {
+                    "Name": "water_temp_c",
+                    "ColumnType": 2
+                },
+                {
+                    "Name": "lane",
+                    "ColumnType": 1
+                },
+                {
+                    "Name": "speed",
+                    "ColumnType": 2
+                },
+                {
+                    "Name": "speedMeanRolling3Grouped",
+                    "ColumnType": 2
+                },
+                {
+                    "Name": "speedMeanRolling7Grouped",
+                    "ColumnType": 2
+                },
+                {
+                    "Name": "moving3GreaterThan7",
+                    "ColumnType": 2
+                },
+                {
+                    "Name": "trial_id",
+                    "ColumnName": "trial_id",
+                    "ColumnType": 1
+                },
+                {
+                    "Name": "date",
+                    "ColumnName": "date",
+                    "ColumnType": 6
+                },
+                {
+                    "Name": "breed",
+                    "ColumnName": "breed",
+                    "ColumnType": 4
+                },
+                {
+                    "Name": "distance_m",
+                    "ColumnName": "distance_m",
+                    "ColumnType": 1
+                },
+                {
+                    "Name": "swim_time_seconds",
+                    "ColumnName": "swim_time_seconds",
+                    "ColumnType": 2
+                },
+                {
+                    "Name": "water_temp_c",
+                    "ColumnName": "water_temp_c",
+                    "ColumnType": 2
+                },
+                {
+                    "Name": "lane",
+                    "ColumnName": "lane",
+                    "ColumnType": 1
+                }
+            ],
+            "hasHeaders": false,
+            "type": "pandas.core.frame.DataFrame"
+        },
+        "fish_swimDfMeanRolling3": {
+            "type": "pandas.core.series.Series"
+        },
+        "fish_swimDfMeanRolling3Df": {
+            "type": "pandas.core.frame.DataFrame",
+            "columns": [
+                {
+                    "Name": "index",
+                    "ColumnType": 1
+                },
+                {
+                    "Name": "breed",
+                    "ColumnType": 0
+                },
+                {
+                    "Name": "rowIndex",
+                    "ColumnType": 1
+                },
+                {
+                    "Name": "speedMeanRolling3",
+                    "ColumnType": 2
+                }
+            ]
+        },
+        "fish_swimDfMeanRolling7": {
+            "type": "pandas.core.series.Series"
+        },
+        "fish_swimDfMeanRolling7Df": {
+            "type": "pandas.core.frame.DataFrame",
+            "columns": [
+                {
+                    "Name": "index",
+                    "ColumnType": 1
+                },
+                {
+                    "Name": "breed",
+                    "ColumnType": 0
+                },
+                {
+                    "Name": "rowIndex",
+                    "ColumnType": 1
+                },
+                {
+                    "Name": "speedMeanRolling7",
+                    "ColumnType": 2
+                }
+            ]
+        },
+        "fish_swimDfRowCount": {
+            "type": "int"
+        }
+    }
+}

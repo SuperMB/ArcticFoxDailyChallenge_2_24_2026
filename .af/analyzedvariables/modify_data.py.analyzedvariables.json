@@ -1,0 +1,38 @@
+{
+    "variables": {
+        "fish_swim_originalDf": {
+            "columns": [
+                {
+                    "Name": "trial_id",
+                    "ColumnType": 1
+                },
+                {
+                    "Name": "date",
+                    "ColumnType": 6
+                },
+                {
+                    "Name": "breed",
+                    "ColumnType": 0
+                },
+                {
+                    "Name": "distance_m",
+                    "ColumnType": 1
+                },
+                {
+                    "Name": "swim_time_seconds",
+                    "ColumnType": 2
+                },
+                {
+                    "Name": "water_temp_c",
+                    "ColumnType": 2
+                },
+                {
+                    "Name": "lane",
+                    "ColumnType": 1
+                }
+            ],
+            "hasHeaders": false,
+            "type": "pandas.core.frame.DataFrame"
+        }
+    }
+}

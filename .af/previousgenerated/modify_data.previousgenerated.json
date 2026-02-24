@@ -1,0 +1,58 @@
+{
+    "0000": [
+        {
+            "PreviouslyGenerated": "import pandas as pd\nimport numpy as np\nimport arcticfox ",
+            "Existing": "import pandas as pd\nimport numpy as np\nimport arcticfox "
+        }
+    ],
+    "243905146764523367": [
+        {
+            "PreviouslyGenerated": "arcticfox.projectpath('modify_data.py') ",
+            "Existing": "arcticfox.projectpath('modify_data.py') "
+        }
+    ],
+    "013905146764523367": [
+        {
+            "PreviouslyGenerated": "fish_swim_originalDf = pd.read_csv('fish_swim.original.csv')\nfish_swim_originalDf['date'] = pd.to_datetime(fish_swim_originalDf['date']) ",
+            "Existing": "fish_swim_originalDf = pd.read_csv('fish_swim.original.csv')\nfish_swim_originalDf['date'] = pd.to_datetime(fish_swim_originalDf['date']) "
+        }
+    ],
+    "243905733947753367": [
+        {
+            "PreviouslyGenerated": "pd.set_option('display.width', 10000)\npd.set_option('display.max_columns', None) ",
+            "Existing": "pd.set_option('display.width', 10000)\npd.set_option('display.max_columns', None) "
+        }
+    ],
+    "013905733947753367": [
+        {
+            "PreviouslyGenerated": "print(fish_swim_originalDf.astype(str).fillna('').head()) #)1 ",
+            "Existing": "print(fish_swim_originalDf.astype(str).fillna('').head()) #)1 "
+        }
+    ],
+    "013905130002983367": [
+        {
+            "PreviouslyGenerated": "fish_swim_originalDf = fish_swim_originalDf.sample(frac=1).reset_index(drop=True) ",
+            "Existing": "fish_swim_originalDf = fish_swim_originalDf.sample(frac=1).reset_index(drop=True) "
+        }
+    ],
+    "013905898980863367": [
+        {
+            "PreviouslyGenerated": "fish_swim_originalDf = fish_swim_originalDf.reset_index(drop=True) ",
+            "Existing": "fish_swim_originalDf = fish_swim_originalDf.reset_index(drop=True) "
+        }
+    ],
+    "013905618918153367": [
+        {
+            "PreviouslyGenerated": "#***DataframeSave: Saves the current columns and data within a dataframe to either a csv or xlsx file. This is useful for when you have finished processing and analyzing data and are ready to save it, save checkpoints along the process of cleaning data, and debugging to see the entire values within a dataframe.\n#***\n#***DataframeSave saves a dataframe to a csv file. Which of the following would you like to do?\n#***- Use the dataframe's name for the csv file? #> `select\n#***- Specify the file name? #> `select --fileName ?",
+            "Existing": "#***DataframeSave: Saves the current columns and data within a dataframe to either a csv or xlsx file. This is useful for when you have finished processing and analyzing data and are ready to save it, save checkpoints along the process of cleaning data, and debugging to see the entire values within a dataframe.\n#***\n#***DataframeSave saves a dataframe to a csv file. Which of the following would you like to do?\n#***- Use the dataframe's name for the csv file? #> `select\n#***- Specify the file name? #> `select --fileName ?"
+        },
+        {
+            "PreviouslyGenerated": "#***How do you set --fileName? Change --fileName ? to the desired name of the csv.\n#***- Example: --fileName MyData ",
+            "Existing": "#***How do you set --fileName? Change --fileName ? to the desired name of the csv.\n#***- Example: --fileName MyData "
+        },
+        {
+            "PreviouslyGenerated": "fish_swim_originalDf.to_csv('fish_swim.csv', index=False) ",
+            "Existing": "fish_swim_originalDf.to_csv('fish_swim.csv', index=False) "
+        }
+    ]
+}
